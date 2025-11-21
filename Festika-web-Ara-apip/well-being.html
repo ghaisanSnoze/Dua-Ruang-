@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  
+  <title>Well-Being Check — FESTIKA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <nav class="container">
+      <h1 class="brand">FESTIKA</h1>
+
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="well-being.html">Well-Being</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="career-quiz.html">Career</a></li>
+      </ul>
+
+      <div class="theme-wrap">
+        <span class="theme-label" id="themeLabel">Dark Mode</span>
+        <button id="themeToggle" class="theme-toggle">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="container fade-in" id="wb-section">
+    <h2>Well-Being Check</h2>
+
+    <p class="intro">
+      Geser slider untuk menilai mood kamu hari ini — emoji akan berubah sesuai perasaan kamu 👍
+    </p>
+
+    <div class="wb-card">
+      <div class="emoji-display" id="emojiDisplay">😐</div>
+
+      <input type="range" id="moodSlider" min="1" max="10" value="5">
+
+      <button id="submitMood" class="btn">Submit Mood</button>
+      <button id="showHistory" class="btn ghost">History Mood</button>
+
+      <div id="mood-result"></div>
+      <div id="mood-history" class="history-card" style="display:none;"></div>
+    </div>
+    
+  </section>
+
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/emoji.js"></script>
+
+</body>
+</html>

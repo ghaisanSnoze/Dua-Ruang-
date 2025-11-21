@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Learning Tools — FESTIKA</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="container">
+    <h1 class="brand">FESTIKA</h1>
+    <ul class="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="well-being.html">Well-Being</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="career-quiz.html">Career</a></li>
+    </ul>
+    <div class="theme-wrap">
+      <span id="themeLabel" class="theme-label">Dark Mode</span>
+      <button id="themeToggle" class="theme-toggle">🌙</button>
+    </div>
+  </nav>
+</header>
+
+<section class="container fade-in" id="pomodoro-section">
+  <h2>Pomodoro Timer</h2>
+  <div class="timer-card">
+    <div id="timerDisplay">25:00</div>
+    <div id="encouragement"></div>
+    <div id="animationArea">
+      <!-- Video animasi -->
+      <video id="waitingVideo" autoplay loop muted width="150" height="150">
+        <source src="assets/Animation/waiting.mp4" type="video/mp4">
+      </video>
+      <video id="finishedVideo" autoplay muted width="150" height="150" style="display:none">
+        <source src="assets/Animation/break.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="timer-controls">
+      <button id="startBtn" class="btn">Start</button>
+      <button id="stopBtn" class="btn ghost">Stop</button>
+      <button id="resetBtn" class="btn ghost">Reset</button>
+    </div>
+  </div>
+  <div id="sessionInfo" style="margin-top:14px; color:var(--muted);">Sesi ke: 1</div>
+</section>
+
+<audio id="bellSound" src="sounds/bell.mp3" preload="auto"></audio>
+
+<script src="js/tools.js"></script>
+<script src="js/theme.js"></script>
+</body>
+</html>
